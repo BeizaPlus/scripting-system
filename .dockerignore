@@ -1,0 +1,32 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+env
+pip-log.txt
+pip-delete-this-directory.txt
+.tox
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git
+.mypy_cache
+.pytest_cache
+.hypothesis
+.env
+.venv
+venv/
+ENV/
+env/
+.venv/
+web-interface/
+# Allow config directory and firebase config
+!config/
+!config/firebase.config.json
+# Exclude web-interface JSON files specifically
+web-interface/*.json
